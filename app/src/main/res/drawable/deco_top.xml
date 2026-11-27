@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Top-right corner: big soft circle, ring, sparkle and dots -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="260dp"
+    android:height="260dp"
+    android:viewportWidth="260"
+    android:viewportHeight="260">
+    <path
+        android:fillColor="@color/deco_pink"
+        android:pathData="M240,20m-110,0a110,110 0,1 1,220 0a110,110 0,1 1,-220 0" />
+    <path
+        android:pathData="M215,55m-66,0a66,66 0,1 1,132 0a66,66 0,1 1,-132 0"
+        android:strokeWidth="5"
+        android:strokeColor="@color/deco_white" />
+    <path
+        android:fillColor="@color/deco_sky"
+        android:pathData="M96,150m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0" />
+    <path
+        android:fillColor="@color/deco_butter"
+        android:pathData="M150,214m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0" />
+    <path
+        android:fillColor="@color/deco_white"
+        android:pathData="M70,40 Q73,62 95,65 Q73,68 70,90 Q67,68 45,65 Q67,62 70,40Z" />
+    <path
+        android:fillColor="@color/deco_mint"
+        android:pathData="M30,150m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+</vector>

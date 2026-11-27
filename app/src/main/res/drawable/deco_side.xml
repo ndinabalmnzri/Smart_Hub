@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mid-right edge: small sparkles, dots and a squiggle -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="110dp"
+    android:height="200dp"
+    android:viewportWidth="110"
+    android:viewportHeight="200">
+    <path
+        android:fillColor="@color/deco_white"
+        android:pathData="M78,30 Q80,44 94,46 Q80,48 78,62 Q76,48 62,46 Q76,44 78,30Z" />
+    <path
+        android:fillColor="@color/deco_lilac"
+        android:pathData="M30,90m-8,0a8,8 0,1 1,16 0a8,8 0,1 1,-16 0" />
+    <path
+        android:pathData="M60,120 q10,-14 20,0 t20,0"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeColor="@color/deco_pink" />
+    <path
+        android:fillColor="@color/deco_butter"
+        android:pathData="M85,165m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+    <path
+        android:fillColor="@color/deco_mint"
+        android:pathData="M25,175m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+</vector>

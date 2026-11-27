@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Smart Learning &amp; Trivia Hub</string>
+
+    <!-- Main / registration -->
+    <string name="main_title">Smart Learning &amp; Trivia Hub</string>
+    <string name="main_subtitle">Quick quizzes, instant feedback and short study notes to help you learn faster.</string>
+    <string name="label_name">YOUR NAME</string>
+    <string name="hint_name">Enter your full name</string>
+    <string name="label_id">YOUR ID</string>
+    <string name="hint_id">Enter any ID (letters or numbers)</string>
+    <string name="label_difficulty">DIFFICULTY</string>
+    <string name="diff_easy">Easy</string>
+    <string name="diff_medium">Medium</string>
+    <string name="diff_hard">Hard</string>
+    <string name="btn_start">Start Quiz  ▶</string>
+    <string name="footer_source">Questions based on androidprogramming.qayyumri.xyz  ↗</string>
+    <string name="err_name_empty">Please enter your name.</string>
+    <string name="err_name_invalid">Name must be 3-60 letters (no numbers).</string>
+    <string name="err_id_empty">Please enter your ID.</string>
+    <string name="err_id_invalid">ID must be 3-15 letters or numbers.</string>
+    <string name="toast_welcome">Welcome, %1$s! Let\'s revise 🌸</string>
+
+    <!-- Quiz -->
+    <string name="greeting_fmt">Hi, %1$s 👋</string>
+    <string name="score_chip">⭐ %1$d</string>
+    <string name="streak_chip">🔥 %1$d</string>
+    <string name="progress_fmt">QUESTION %1$d OF %2$d</string>
+    <string name="source_checking">⏳ Checking the course website…</string>
+    <string name="source_live">🟢 Live: %1$s</string>
+    <string name="source_live_generic">🟢 Connected to the course website</string>
+    <string name="source_offline">⚪ Offline mode: using the built-in question bank</string>
+    <string name="btn_next">Next question  →</string>
+    <string name="btn_finish">See my results  🏆</string>
+    <string name="btn_review">📖 Review this topic on the course site  ↗</string>
+    <string name="note_title">💡 QUICK NOTE</string>
+    <string name="option_a">A    %1$s</string>
+    <string name="option_b">B    %1$s</string>
+    <string name="option_c">C    %1$s</string>
+    <string name="option_d">D    %1$s</string>
+    <string name="feedback_wrong">Not quite. The answer is: %1$s</string>
+    <string name="snack_correct">Correct! +1 point</string>
+    <string name="snack_wrong">Incorrect, keep going!</string>
+    <string name="toast_streak">🔥 %1$d in a row!</string>
+    <string name="err_no_questions">Couldn\'t load the question bank.</string>
+    <string name="err_no_browser">No browser found to open the link.</string>
+    <string-array name="praise">
+        <item>Spot on!</item>
+        <item>Brilliant!</item>
+        <item>You nailed it!</item>
+        <item>Genius move!</item>
+        <item>Correct!</item>
+    </string-array>
+
+    <!-- Result -->
+    <string name="student_line">%1$s  •  %2$s</string>
+    <string name="grade_outstanding">Outstanding! 🌟</string>
+    <string name="grade_great">Great job! 🎉</string>
+    <string name="grade_good">Good effort! 👍</string>
+    <string name="grade_keep">Keep practising! 💪</string>
+    <string name="percent_zero">0%</string>
+    <string name="percent_fmt">%1$d%%</string>
+    <string name="score_line">%1$d / %2$d correct</string>
+    <string name="chip_correct">✅ %1$d correct</string>
+    <string name="chip_wrong">❌ %1$d wrong</string>
+    <string name="breakdown_title">ANSWER BREAKDOWN</string>
+    <string name="breakdown_hint">Tap a question to open its topic on the course site</string>
+    <string name="q_number">Q%1$d.  %2$s</string>
+    <string name="your_answer">Your answer: %1$s</string>
+    <string name="correct_answer">Correct answer: %1$s</string>
+    <string name="btn_course">Open course website  🌐</string>
+    <string name="btn_restart">Restart Quiz  ↺</string>
+
+    <!-- Accessibility -->
+    <string name="cd_logo">App logo</string>
+    <string name="cd_trophy">Trophy</string>
+    <string name="cd_feedback">Answer feedback icon</string>
+    <string name="cd_result_icon">Correct or incorrect icon</string>
+</resources>

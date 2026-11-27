@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bottom-left corner: soft circle, ring, plus signs and sparkle -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="280dp"
+    android:height="280dp"
+    android:viewportWidth="280"
+    android:viewportHeight="280">
+    <path
+        android:fillColor="@color/deco_sky"
+        android:pathData="M30,260m-125,0a125,125 0,1 1,250 0a125,125 0,1 1,-250 0" />
+    <path
+        android:pathData="M60,225m-85,0a85,85 0,1 1,170 0a85,85 0,1 1,-170 0"
+        android:strokeWidth="5"
+        android:strokeColor="@color/deco_lilac" />
+    <path
+        android:fillColor="@color/deco_mint"
+        android:pathData="M200,150m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0" />
+    <path
+        android:fillColor="@color/deco_peach"
+        android:pathData="M235,235m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+    <path
+        android:fillColor="@color/deco_white"
+        android:pathData="M180,40 Q183,58 201,61 Q183,64 180,82 Q177,64 159,61 Q177,58 180,40Z" />
+    <path
+        android:pathData="M120,110 L120,134 M108,122 L132,122"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeColor="@color/deco_lilac" />
+    <path
+        android:pathData="M240,60 L240,80 M230,70 L250,70"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeColor="@color/deco_pink" />
+</vector>

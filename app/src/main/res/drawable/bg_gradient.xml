@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Window background: pastel gradient + soft decorations in the corners -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:centerColor="@color/bg_mid"
+                android:endColor="@color/bg_end"
+                android:startColor="@color/bg_start"
+                android:type="linear" />
+        </shape>
+    </item>
+    <item
+        android:drawable="@drawable/deco_top"
+        android:gravity="top|end" />
+    <item
+        android:drawable="@drawable/deco_bottom"
+        android:gravity="bottom|start" />
+    <item
+        android:drawable="@drawable/deco_side"
+        android:gravity="center_vertical|end" />
+</layer-list>
